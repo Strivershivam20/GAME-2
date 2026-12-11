@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Grammar Quest</title><link rel="stylesheet" href="style.css"></head>
+<body><main class="stage"><header class="topbar"><b>GRAMMAR QUEST</b><span>THE LANGUAGE TRIALS</span><div>SCORE <strong id="score">0</strong></div></header>
+<section class="game-shell"><aside class="side-panel"><small>YOUR PROGRESS</small><div class="progress-number"><span id="current-number">01</span> / 10</div><div class="progress-track"><div id="progress-fill"></div></div><p id="progress-percent">10%</p><hr><small>STREAK</small><h3 id="streak">0</h3><small>ATTEMPTS</small><h3 id="attempts">0</h3><blockquote>“Words are the architecture of thought.”</blockquote></aside>
+<section class="question-area"><div class="eyebrow">THE GRAMMAR ARENA</div><p class="kicker">CHALLENGE <span id="challenge-index">01</span></p><h1 id="question"></h1><p id="instruction"></p><div class="options" id="options" role="group" aria-label="Answer options"></div>
+<div class="feedback" id="feedback" role="status" aria-live="polite"><span class="feedback-symbol" id="feedback-symbol">✦</span><span id="feedback-text">Choose wisely. Your journey begins now.</span></div>
+<div class="actions"><div><button id="hint-btn" type="button">✧ Hint</button> <button id="answer-btn" type="button">◉ Reveal answer</button></div><button class="next-btn" id="next-btn" type="button" disabled>NEXT CHALLENGE →</button></div><div class="hint-box" id="hint-box" hidden><b>HINT UNLOCKED</b><p id="hint-text"></p></div></section></section></main>
+<div class="modal-backdrop" id="result-modal" hidden><section class="modal" role="dialog" aria-modal="true"><h2 id="result-title">QUEST CLEARED</h2><p>Your final score</p><strong id="final-score">0</strong> / 100<p id="result-message"></p><button id="restart-btn">PLAY AGAIN ↻</button></section></div>
+<script src="script.js"></script></body></html>
